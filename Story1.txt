@@ -1,7 +1,17 @@
 Command Line en VS
 
 mkdir = crear directorio
-ls= enlistar/ mostrar los elementos dentro de una carpeta/directorio
-cd= moverse de carpeta (cd .. para volver a la carpeta anterior)
-touch= para crear un documento
-code= para abrir un documento en VS (visual studio)
+ls = enlistar/ mostrar los elementos dentro de una carpeta/directorio
+cd = moverse de carpeta (cd .. para volver a la carpeta anterior)
+touch = para crear un documento
+code = para abrir un documento en VS (visual studio)
+git status = para ver los archivos en la staging area
+git add = para añadir archivos en la staging area (ej. git add archivo.txt)
+git commit -m" = permite guardar los cambios que he hecho en el codigo
+gitt add . = añadir todos los archivos de la carpeta en la que estoy trabajando, subirlos a la staging area.
+git log = arroja toda la información de los commits hechos
+git checkout = por si la cago editando esto me permite volver a la ultima version que hice de un archivo, es como un ctrl z
+git init = para iniciar el repositorio local
+git remote add <name> <url> = para crear un repositorio remoto en base al que tengo en mi local (EJ: git remote add origin https/github...)
+git push -u <remote-name> <branch-name> = para mover mi repositorio local a el repositorio remoto en una específica branch (EJ: git push -u origin main)
+
