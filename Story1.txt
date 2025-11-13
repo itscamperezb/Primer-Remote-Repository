@@ -1,0 +1,7 @@
+Command Line en VS
+
+mkdir = crear directorio
+ls= enlistar/ mostrar los elementos dentro de una carpeta/directorio
+cd= moverse de carpeta (cd .. para volver a la carpeta anterior)
+touch= para crear un documento
+code= para abrir un documento en VS (visual studio)
